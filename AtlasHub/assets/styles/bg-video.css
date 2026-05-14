@@ -1,0 +1,64 @@
+.bg-video-wrapper {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.bg-video-wrapper video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.90;
+  filter: saturate(0.9) brightness(0.92);
+}
+
+.bg-video-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.30);
+  pointer-events: none;
+}
+
+.webpage,
+.mainContent1,
+.footer,
+.chat-widget,
+.navbar,
+.auth-modal {
+  position: relative;
+  z-index: 1;
+}
+
+.resource-carousel-card {
+  transition: box-shadow 0.35s ease, outline 0.35s ease;
+}
+
+.resource-carousel-card:hover {
+  outline: 2px solid rgba(59, 139, 123, 0.35);
+  box-shadow: 0 18px 36px rgba(30, 67, 58, 0.16);
+}
+
+.resource-carousel-btn {
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.resource-carousel-btn:hover {
+  transform: scale(1.05);
+}
+
+@supports (-webkit-touch-callout: none) {
+  .bg-video-wrapper {
+    height: -webkit-fill-available;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .bg-video-wrapper video {
+    min-height: 100vh;
+    min-height: -webkit-fill-available;
+  }
+}
